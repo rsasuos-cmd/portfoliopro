@@ -5315,11 +5315,11 @@ function toggleTheme() {
 // INIT
 // =====================================
 loadState();
-// Inject pre-configured GitHub credentials (set once, stored in localStorage)
+// Pre-configure Gist ID (token é inserido manualmente em Configurações)
 (function() {
-  const PRE_TOKEN = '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';
-  if (PRE_TOKEN && !getGistToken()) {
-    setGistToken(PRE_TOKEN);
+  const PRE_GIST_ID = '2c09f3fb02dfe0b998fa2ea36c8aebfc';
+  if (PRE_GIST_ID && !getGistId()) {
+    setGistId(PRE_GIST_ID);
   }
 })();
 // Restore theme
